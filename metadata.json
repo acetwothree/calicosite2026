@@ -1,0 +1,8 @@
+{
+  "name": "Calico Cat Cafe",
+  "description": "A cozy, beautiful, and authentic remake of the Calico Cat Café in Oaklyn, New Jersey. Plan a visit to play with adoptable cats in partnership with Homeward Bound, explore custom beverages, and book sessions via Acuity Scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
